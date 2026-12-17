@@ -2,6 +2,6 @@ import "./Navbar.css"
 
 export const Navbar = () => {
   return (
-    <div>Navbar</div>
+    <div className="navbar">Navbar</div>
   )
 }
