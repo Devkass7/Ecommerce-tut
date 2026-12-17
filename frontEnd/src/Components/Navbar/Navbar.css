@@ -10,11 +10,24 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
+    p{
+        color: #171717;
+        font-size: 38px;
+        font-weight: 600;
+    }
+
+    li{
+        cursor: pointer;
+    }
 }
 
 .nav-menu{
     display: flex;justify-content: space-between;
     list-style-type: none;
     gap: 0.5rem; 
+    color: #626262;
+    font-size: 20px;
+    font-weight: 500;
    
 }
