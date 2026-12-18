@@ -12,10 +12,10 @@ export const Navbar = () => {
         <img src={logo} alt="Shop logo" />
         <p>ClearPath</p>
         <ul className="nav-menu">
-            <li onClick={()=>{setMenu("Shop")}}>Shop {menu === "Shop"?<hr />: ""}</li>
-            <li onClick={()=>{setMenu("Men")}}>Men</li>
-            <li onClick={()=>{setMenu("Women")}}>Women</li>
-            <li onClick={()=>{setMenu("kids")}}>Kids</li>
+            <li onClick={()=>{setMenu("Shop")}}>Shop {menu === "Shop"?<hr />:<></>}</li>
+            <li onClick={()=>{setMenu("Men")}}>Men {menu === "Men"?<hr />:<></>} </li>
+            <li onClick={()=>{setMenu("Women")}}>Women {menu === "Women"?<hr />:<></>} </li>
+            <li onClick={()=>{setMenu("kids")}}>Kids {menu === "Kids"?<hr />:<></>} </li>
         </ul></div>
         <div className="nav-login-cart">
             <button>Login</button>
