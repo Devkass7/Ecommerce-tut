@@ -19,6 +19,7 @@
 
     li{
         cursor: pointer;
+        margin-top: 25px;
     }
 
     hr{
@@ -27,6 +28,7 @@
         height: 3px;
         border-radius: 10px;
         background: #ff4141;
+       
     }
 }
 
