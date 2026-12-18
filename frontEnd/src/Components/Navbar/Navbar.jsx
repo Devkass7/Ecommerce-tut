@@ -5,7 +5,7 @@ import { useState } from "react";
 
 export const Navbar = () => {
 
-    const[menu, setMenu] =useState("hop")
+    const[menu, setMenu] =useState("Shop")
   return (
     <div className="navbar">
       <div className="nav-logo">
