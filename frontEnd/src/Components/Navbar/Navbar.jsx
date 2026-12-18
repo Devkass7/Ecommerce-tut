@@ -9,7 +9,7 @@ export const Navbar = () => {
         <img src={logo} alt="Shop logo" />
         <p>ClearPath</p>
         <ul className="nav-menu">
-            <li>Shop</li>
+            <li>Shop <hr /></li>
             <li>Men</li>
             <li>Women</li>
             <li>Kids</li>
