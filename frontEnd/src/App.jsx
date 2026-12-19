@@ -1,6 +1,9 @@
 import { Navbar } from "./Components/Navbar/Navbar";
 import { BrowserRouter, Route, Routes } from "react-router";
 import { Shop } from "./Pages/Shop";
+import { ProductPage} from "./Pages/ProductPage"
+import {ShopCategory} from "./Pages/ShopCategory";
+import {Cart} from "./Pages/Cart"
 import { LogInSingUp } from "./Pages/LogInSingUp"
 // import './App.css'
 
@@ -11,11 +14,11 @@ function App() {
         <Navbar />
         <Routes>
           <Route path="/" element ={<Shop/>} />
-        <Routes path="/products"  element = {<Product />}/>
-        <Routes path="/men"  element = {<ShopCagory category="men" />}/>
-        <Routes path="/women"  element = {<ShopCagory category="women" />}/>
-        <Routes path="/kids"  element = {<ShopCagory category="kids" />}/>
-        <Route path="/products/:id"  element= {<Product />} />
+        <Route path="/products"  element = {<ProductPage />}/>
+        <Route path="/men"  element = {<ShopCategory category="men" />}/>
+        <Route path="/women"  element = {<ShopCategory category="women" />}/>
+        <Route path="/kids"  element = {<ShopCategory category="kids" />}/>
+        <Route path="/products/:id"  element= {<ProductPage />} />
 
         <Route path="/cart" element = {<Cart />} />
          <Route path="/cart" element = {<Cart />} />

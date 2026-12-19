@@ -2,6 +2,7 @@ import "./Navbar.css";
 import logo from "../Assets/logo.png";
 import cart_icon from "../Assets/cart_icon.png";
 import { useState } from "react";
+import { Link } from "react-router";
 
 export const Navbar = () => {
 
@@ -9,7 +10,7 @@ export const Navbar = () => {
   return (
     <div className="navbar">
       <div className="nav-logo">
-        <img src={logo} alt="Shop logo" />
+        <Link to="/"><img src={logo} alt="Shop logo" /></Link>
         <p>ClearPath</p>
         <ul className="nav-menu">
             <li onClick={()=>{setMenu("Shop")}}>Shop {menu === "Shop"?<hr />:<></>}</li>
