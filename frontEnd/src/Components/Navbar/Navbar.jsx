@@ -10,8 +10,10 @@ export const Navbar = () => {
   return (
     <div className="navbar">
       <div className="nav-logo">
-        <Link to="/"><img src={logo} alt="Shop logo" /></Link>
+        <Link to="/"><img src={logo} alt="Shop logo" /> 
         <p>ClearPath</p>
+        </Link>
+       
         <ul className="nav-menu">
             <li onClick={()=>{setMenu("Shop")}}>Shop {menu === "Shop"?<hr />:<></>}</li>
             <li onClick={()=>{setMenu("Men")}}>Men {menu === "Men"?<hr />:<></>} </li>
