@@ -17,10 +17,10 @@ export const Navbar = () => {
         
        
         <ul className="nav-menu">
-          <Link className="link" to="/"><li onClick={()=>{setMenu("Shop")}}>Shop {menu === "Shop"?<hr />:<></>}</li> </Link>
-          <Link className="link" to="men"><li onClick={()=>{setMenu("Men")}}>Men {menu === "Men"?<hr />:<></>} </li></Link>
-          <Link className="link" to="women"><li onClick={()=>{setMenu("Women")}}>Women {menu === "Women"?<hr />:<></>} </li></Link>
-          <Link className="link" to="kids"><li onClick={()=>{setMenu("Kids")}}>Kids {menu === "Kids"?<hr />:<></>} </li></Link>
+         <li onClick={()=>{setMenu("Shop")}}> <Link className="link" to="/">Shop  </Link>{menu === "Shop"?<hr />:<></>}</li>
+        <li onClick={()=>{setMenu("Men")}}>  <Link className="link" to="men">Men</Link> {menu === "Men"?<hr />:<></>} </li>
+         <li onClick={()=>{setMenu("Women")}}> <Link className="link" to="women">Women </Link>{menu === "Women"?<hr />:<></>} </li>
+         <li onClick={()=>{setMenu("Kids")}}> <Link className="link" to="kids">Kids</Link> {menu === "Kids"?<hr />:<></>} </li>
             
             
             
@@ -28,9 +28,9 @@ export const Navbar = () => {
         </ul></div>
         <div className="nav-login-cart">
             
-            <Link className="link"  to="login  "><button>Login</button></Link>
+            <button><Link className="link"  to="login  ">Login</Link></button>
             <Link className="link"  to="cart"> <img src={cart_icon} alt="cart icon" /></Link>
-            <Link  className="link" to="cart"><div className="nav-cart-count">0</div></Link>
+            <div className="nav-cart-count"><Link  className="link" to="cart">0</Link></div>
            
             
         </div>
