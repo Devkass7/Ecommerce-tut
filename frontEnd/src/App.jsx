@@ -19,7 +19,7 @@ function App() {
         <Route path="/women"  element = {<ShopCategory category="women" />}/>
         <Route path="/kids"  element = {<ShopCategory category="kids" />}/>
         <Route path="/products/:id"  element= {<ProductPage />} />
-
+    <Route path="/login" element={<LogInSingUp />}/>
         <Route path="/cart" element = {<Cart />} />
          <Route path="/cart" element = {<Cart />} />
         </Routes>

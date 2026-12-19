@@ -27,9 +27,12 @@ export const Navbar = () => {
             
         </ul></div>
         <div className="nav-login-cart">
-            <button>Login</button>
-            <img src={cart_icon} alt="cart icon" />
-            <div className="nav-cart-count">0</div>
+            
+            <Link className="link"  to="login  "><button>Login</button></Link>
+            <Link className="link"  to="cart"> <img src={cart_icon} alt="cart icon" /></Link>
+            <Link  className="link" to="cart"><div className="nav-cart-count">0</div></Link>
+           
+            
         </div>
       
 
