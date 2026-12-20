@@ -37,3 +37,18 @@
     }
 }
 
+.hero-latest-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: #ffff;
+    padding: 20px;
+    font-weight: 500;
+    
+}
