@@ -1,8 +1,11 @@
-item{
-    width: 350px;
+.item{
+    width: 250px;
+
+   
 
     p{
         margin: 6px 0px;
+        font-size: 12px;
     }
 
     &:hover{
@@ -11,10 +14,7 @@ item{
     }
 }
 
-.item-prices{
-    display: flex;
-    gap: 20px;
-}
+
 
 .item-price-new{
     color: #374151;
@@ -27,4 +27,8 @@ item{
     font-size: 18px;
     font-weight: 500;
     text-decoration: line-through;
+}
+
+.item-prices{
+    display: flex;
 }

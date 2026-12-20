@@ -7,9 +7,9 @@ export default function Item(props) {
         <p>{props.name}</p>
         <div className="item-prices">
             <div className="item-price-new"></div>
-            {props.new_price}
+            GHC {props.new_price}
             <div className="item-price-old">
-                {props.old_price}
+                GHC {props.old_price}
             </div>
         </div>
         </div>
