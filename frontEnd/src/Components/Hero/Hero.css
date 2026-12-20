@@ -26,3 +26,14 @@
         font-weight: 700;
     }
 }
+
+.hero-hand-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    img{
+        width: 105px;
+    }
+}
+
