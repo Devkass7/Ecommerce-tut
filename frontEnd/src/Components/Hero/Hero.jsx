@@ -1,4 +1,6 @@
 import hand_icon from "../Assets/hand_icon.png"
+import arrow_icon from "../Assets/arrow.png"
+import hero_image from "../Assets/hero_image.png"
 import "./Hero.css"
 
 export default function Hero() {
@@ -11,9 +13,17 @@ export default function Hero() {
                     <p>New</p>
                     <img src={hand_icon} alt="hand icon picture" />
                 </div>
+                <p>Collections</p>
+                <p>For everyone</p>
+            </div>
+            <div className="hero-latest-btn">
+                <div>Latest Collection</div>
+                <img src={arrow_icon} alt="photo of arrow " />
             </div>
         </div>
-        <div className="hero-right"></div>
+        <div className="hero-right">
+            <img src={hero_image} alt="photo of image" />
+        </div>
     </div>
   )
 }
