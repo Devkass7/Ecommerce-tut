@@ -12,6 +12,7 @@ export const Popular = () => {
           return (
             <Item
                 key={i}
+                id ={el.id}
               image={el.image}
               name={el.name}
               new_price={el.new_price}
