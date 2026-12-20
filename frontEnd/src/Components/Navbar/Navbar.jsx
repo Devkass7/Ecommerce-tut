@@ -13,7 +13,7 @@ export const Navbar = () => {
         <Link className="link" to="/"><img src={logo} alt="Shop logo" /> 
         
         </Link>
-        <p><Link className="link" to="/">ClearPat</Link>h</p>
+        <p><Link className="link" to="/">ClearPath</Link></p>
         
        
         <ul className="nav-menu">
