@@ -8,10 +8,10 @@ export const Popular = () => {
       <h1>POPULAR IN WOMEN</h1>
       <hr />
       <div className="popular-item">
-        {data_product.map((el) => {
+        {data_product.map((el,i) => {
           return (
             <Item
-                key={el.id}
+                key={i}
               image={el.image}
               name={el.name}
               new_price={el.new_price}
