@@ -14,5 +14,30 @@
     flex-direction: column;
     justify-content: center;
 
-    
+    h1{
+        color: #171717;
+        font-size: 80px;
+        font-weight: 600;
+    }
+
+    p{
+        color: #171717;
+        font-weight: 600;
+        font-size: 22px;
+    }
+
+    button{
+        width: 282px;
+        height: 70px;
+        border-radius: 35px;
+        background: #ff4141;
+        cursor: pointer;
+        border: none;
+        color: #ffff;
+        font-size: 22px;
+        font-weight: 500;
+        margin-top: 30px;
+
+    }
 }
+
