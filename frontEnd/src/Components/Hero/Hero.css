@@ -53,6 +53,12 @@
     color: #ffff;
     padding: 20px;
     font-weight: 500;
+    cursor: pointer;
+
+    &:hover{
+        transform: scale(1.1);
+        transform: 2s;
+    }
 
 }
 .hero-right{
