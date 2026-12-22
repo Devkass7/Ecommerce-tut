@@ -1,7 +1,32 @@
 import "./Footer.css"
+import footer_logo from"../Assets/logo_big.png"
+
+import instagram_icon from "../Assets/instagram_icon.png"
+import pintrest_icon from "../Assets/pintrest_icon.png"
+import whatsapp_icon from "../Assets/whatspp_icon.png"
 
 export default function Footer() {
   return (
-    <div>Footer</div>
+   <div className="footer">
+    <div className="footer-logo">
+        <img src={footer_logo} alt= "Photo of footer_logo" />
+        <p>ClearPath</p>
+
+        <ul className="footer-links">
+            <li>Company</li>
+            <li>Products</li>
+            <li>Offices</li>
+            <li>About</li>
+            <li>About</li>
+        </ul>
+
+        <div className="footer-social-icon">
+            <div className="footer-icons-container">
+                <img src= {instagram_icon} alt="instagram icon" />
+            </div>
+        </div>
+
+    </div>
+   </div>
   )
 }
