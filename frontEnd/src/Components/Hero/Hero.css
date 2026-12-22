@@ -57,7 +57,7 @@
 
     &:hover{
         transform: scale(1.1);
-        transform: 2s;
+        transition: 0.5s;
     }
 
 }
