@@ -15,7 +15,7 @@
 
 .newsletter h1{
     color: #454545;
-    font-size: 55px;
+    font-size: 45px;
     font-weight: 600;
 }
 .newsletter p{
@@ -28,4 +28,32 @@
     justify-content: space-between;
     align-items: center;
     background: #ffff;
+
+    width: 730px;
+    height: 70px;
+    border-radius: 80px;
+    border: 1px solid #e3e3e3;
+}
+
+.newsletter input{
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #616161;
+    font-family: Poppin;
+    font-size: 16px;
+}
+
+.newsletter div button{
+width: 210px;
+height: 70px;
+border-radius: 80px;
+background: black;
+color: #fff;
+outline: none;
+border: none;
+cursor: pointer;
+font-weight: 500;
+font-size: 16px;
 }
