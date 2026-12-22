@@ -17,6 +17,13 @@
         font-weight: 700;
     }
 
-    
+    .footer-links{
+        display: flex;
+        list-style-type: none;
+        gap: 50px;
+        color: #252525;
+        font-size: 20px;
+        
+    }
 }
 
