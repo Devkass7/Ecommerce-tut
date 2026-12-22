@@ -2,6 +2,6 @@ import "./NewsLetter.css"
 
 export default function NewsLetter() {
   return (
-    <div>NewsLetter</div>
+    <div className="newsletter">NewsLetter</div>
   )
 }
