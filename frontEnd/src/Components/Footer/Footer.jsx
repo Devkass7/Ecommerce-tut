@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
         <div className="copyright">
             <hr />
-            <p>Copyright @ {date}</p>
+            <p>Copyright @ {date} - All Rights Reserved.</p>
         </div>
     </div>
    </div>
