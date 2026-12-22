@@ -2,6 +2,7 @@ import "./NewCollection.css"
 import new_collectioons from "../Assets/new_collections"
 import Item from "../Items/Item"
 
+
 export default function NewCollection() {
   return (
     <div className="new-collection">
