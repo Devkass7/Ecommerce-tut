@@ -10,5 +10,13 @@
         align-items: center;
         gap: 20px;
     }
+
+    p{
+        color: #383838;
+        font-size: 46px;
+        font-weight: 700;
+    }
+
+    
 }
 
