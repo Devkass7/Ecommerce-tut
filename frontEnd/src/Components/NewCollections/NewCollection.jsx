@@ -9,7 +9,7 @@ export default function NewCollection() {
         <hr />
         <div className="collections">
             {new_collectioons.map((collection, i) => {
-              return <Item />
+              return <Item image = {collection.image} name ={collection.name} new_price ={ collection.new_price} old_price = {collection.old_price} />
             })}
         </div>
     </div>
