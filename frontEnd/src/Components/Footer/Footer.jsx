@@ -23,6 +23,15 @@ export default function Footer() {
         <div className="footer-social-icon">
             <div className="footer-icons-container">
                 <img src= {instagram_icon} alt="instagram icon" />
+
+            </div>
+             <div className="footer-icons-container">
+                <img src= {pintrest_icon} alt="pintrest icon" />
+                
+            </div>
+             <div className="footer-icons-container">
+                <img src= {whatsapp_icon} alt="whatsapp icon" />
+                
             </div>
         </div>
 
