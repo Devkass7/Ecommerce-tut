@@ -6,6 +6,8 @@ import pintrest_icon from "../Assets/pintester_icon.png"
 import whatsapp_icon from "../Assets/whatsapp_icon.png"
 
 export default function Footer() {
+    const date = new Date().getFullYear()
+
   return (
    <div className="footer">
     <div className="footer-logo">
@@ -34,7 +36,10 @@ export default function Footer() {
                 
             </div>
         </div>
-
+        <div className="copyright">
+            <hr />
+            <p>Copyright @ {date}</p>
+        </div>
     </div>
    </div>
   )
