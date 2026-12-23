@@ -5,6 +5,7 @@ import { ProductPage} from "./Pages/ProductPage"
 import {ShopCategory} from "./Pages/ShopCategory";
 import {Cart} from "./Pages/Cart"
 import { LogInSingUp } from "./Pages/LogInSingUp"
+import Footer from "./Components/Footer/Footer";
 // import './App.css'
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         <Route path="/cart" element = {<Cart />} />
          <Route path="/cart" element = {<Cart />} />
         </Routes>
+        <Footer />
       </BrowserRouter>
     </div>
   );
