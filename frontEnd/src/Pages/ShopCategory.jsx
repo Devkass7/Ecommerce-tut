@@ -1,7 +1,11 @@
 import React from 'react'
+import "./css/ShopCategory.css"
+
 
 export const ShopCategory = () => {
   return (
-    <div>ShopCategory</div>
+    <div className='shop-categoryr'>
+
+    </div>
   )
 }
