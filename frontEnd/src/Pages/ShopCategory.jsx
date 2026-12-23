@@ -13,7 +13,7 @@ export const ShopCategory = (props) => {
       <div className="indexSort"><p><span>
         Showing 1 - 12</span> out of 36 products</p>
         <div className="shopCategorysort">
-          Sort by <img src={} alt="" /></div></div>
+          Sort by <img src={dropdown_icon} alt="" /></div></div>
     </div>
   )
 }
