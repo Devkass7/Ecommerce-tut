@@ -8,7 +8,7 @@ export const ShopCategory = (props) => {
   const {all_product} = useContext(ShopContext)
   return (
     <div className='shop-categoryr'>
-
+      <img src={props.banner} alt="" />
     </div>
   )
 }
