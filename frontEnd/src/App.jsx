@@ -19,9 +19,9 @@ function App() {
         <Routes>
           <Route path="/" element ={<Shop/>} />
         <Route path="/products"  element = {<ProductPage />}/>
-        <Route path="/men"  element = {<ShopCategory category="men" />}/>
-        <Route path="/women"  element = {<ShopCategory category="women" />}/>
-        <Route path="/kids"  element = {<ShopCategory category="kids" />}/>
+        <Route path="/men"  element = {<ShopCategory category="men"  banner={men_banner}/>}/>
+        <Route path="/women"  element = {<ShopCategory category="women" banner =  {women_banner}/>}/>
+        <Route path="/kids"  element = {<ShopCategory category="kids" banner = {kids_banner}/>}/>
         <Route path="/products/:id"  element= {<ProductPage />} />
     <Route path="/login" element={<LogInSingUp />}/>
         <Route path="/cart" element = {<Cart />} />
