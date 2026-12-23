@@ -9,6 +9,7 @@
         display: flex;
         align-items: center;
         gap: 20px;
+        flex-direction: column;
     }
 
     p{
@@ -29,6 +30,17 @@
             cursor: pointer;
             
         }
-    }
+  }
+  .footer-social-icon{
+    display: flex;
+   gap: 20px;
+  }
+
+  .footer-icons-container{
+    cursor: pointer;
+    padding: 10px;
+    padding-bottom: 6px;
+    background: #fbfbfb;
+  }
 }
 
