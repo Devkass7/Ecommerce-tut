@@ -7,6 +7,9 @@ import {Cart} from "./Pages/Cart"
 import { LogInSingUp } from "./Pages/LogInSingUp"
 import Footer from "./Components/Footer/Footer";
 // import './App.css'
+import men_banner from "../src/Components/Assets/banner_mens.png"
+import women_banner from "../src/Components/Assets/banner_women.png"
+import kids_banner from "../src/Components/Assets/banner_kids.png"
 
 function App() {
   return (
