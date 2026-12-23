@@ -3,7 +3,7 @@ import "./Item.css"
 export default function Item(props) {
   return (
     <div className="item" key={props.key}>
-        <img src={props.image} alt= {`Photo of ${props.image}`} />
+        <img src={props.image} alt= {`Photo of ${props.name}`} />
         <p>{props.name}</p>
         <div className="item-prices">
             <div className="item-price-new"></div>
