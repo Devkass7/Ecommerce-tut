@@ -36,6 +36,10 @@ export const ShopCategory = (props) => {
                   
                 })}
       </div>
+
+    <div className="shopcategory">
+      Explore More
+    </div>
     </div>
   );
 };
