@@ -8,6 +8,7 @@ export const LogInSingUp = () => {
       <input type="text" placeholder="Your Name" />
       <input type="email" placeholder="Your Email" />
       <input type="password" placeholder="Your Password" />
+      <button>Continue</button>
      </div>
     </div>
   )
