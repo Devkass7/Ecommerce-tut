@@ -30,5 +30,5 @@
 grid-template-columns: repeat(4, 1fr);
 gap: 20px;
 row-gap: 80px;
-margin: 20px 170px;
+margin: 20px 100px;
 }
