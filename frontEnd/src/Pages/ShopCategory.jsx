@@ -28,7 +28,7 @@ export const ShopCategory = (props) => {
                       image={el.image}
                       name={el.name}
                       new_price={el.new_price}
-                      old_price={el.old_price}
+                      old_price={el.old_price}  
                     />
                   );}else{
             return null
