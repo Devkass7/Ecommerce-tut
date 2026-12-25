@@ -28,7 +28,6 @@
 .caterogy-products{
  display: grid;
 grid-template-columns: repeat(4, 1fr);
-
 row-gap: 80px;
 margin: 20px 170px;
 img{
