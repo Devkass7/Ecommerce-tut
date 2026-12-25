@@ -26,7 +26,9 @@ function App() {
     <Route path="/login" element={<LogInSingUp />}/>
         <Route path="/cart" element = {<Cart />} />
          <Route path="/cart" element = {<Cart />} />
+         <Route path="/login" element = {<LogInSingUp />} />
         </Routes>
+        Ro
         <Footer />
       </BrowserRouter>
     </div>

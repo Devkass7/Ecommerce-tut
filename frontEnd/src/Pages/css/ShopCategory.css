@@ -43,4 +43,8 @@ img{
     font-size: 18px;
    color: #787878;
    font-weight: 500;
+   width: 150px;
+   margin: 150px auto;
+   border-radius: 75px;
+   height: 69px;
 }
