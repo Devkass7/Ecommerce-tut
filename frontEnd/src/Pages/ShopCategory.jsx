@@ -10,7 +10,7 @@ export const ShopCategory = (props) => {
   const { all_product } = useContext(ShopContext);
   return (
     <div className="shop-category">
-      <img className="banner" src={props.banner} alt="" />
+      <img className="shop-catebanner" src={props.banner} alt="" />
       <div className="indexSort">
         <p>
           <span>Showing 1 - 12</span> out of 36 products
