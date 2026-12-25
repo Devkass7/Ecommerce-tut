@@ -6,9 +6,11 @@ import NewCollection from '../Components/NewCollections/NewCollection'
 import NewsLetter from '../Components/NewsLetter/NewsLetter'
 
 
+
 export const Shop = () => {
   return (
     <div>
+      
       <Hero />
       <Popular />
       <Offers />
