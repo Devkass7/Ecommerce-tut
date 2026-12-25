@@ -1,8 +1,10 @@
 import React, { useContext } from 'react'
 import "./css/ShopCategory.css"
 import dropdown_icon  from "../Components/Assets/dropdown_icon.png"
+import "../Components/Items/Item"
 
 import { ShopContext } from '../Context/ShopContext';
+import Item from '../Components/Items/Item';
 
 
 export const ShopCategory = (props) => {
@@ -17,7 +19,10 @@ export const ShopCategory = (props) => {
           </div>
           <div className="caterogy-products">
             {all_product.map((product,i) => {
-
+              if(props.category === product.category){
+                <Item image = {collection.image} name ={collection.name} new_price ={ collection.new_price} old_price = {collection.old_price}
+                              key={i} />
+              }
             })}
           </div>
     </div>
