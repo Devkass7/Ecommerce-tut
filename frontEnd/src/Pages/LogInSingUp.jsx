@@ -4,10 +4,10 @@ export const LogInSingUp = () => {
     <div className="loginsignup-container">
      
      <div className="loginsignup-fields"><h1>Sign Up</h1>
-      <input type="text" placeholder="Your Name" />
-      <input type="email" placeholder="Your Email" />
-      <input type="password" placeholder="Your Password" />
-      <button className="login-btn">Continue</button>
+      <input className="forminput" type="text" placeholder="Your Name" />
+      <input  className="forminput" type="email" placeholder="Your Email" />
+      <input className="forminput"  type="password" placeholder="Your Password" />
+      <button className="login-btn ">Continue</button>
       <div className="signuplogin">
         <p>Already having an Account? <span>Login here</span></p>
       </div>
