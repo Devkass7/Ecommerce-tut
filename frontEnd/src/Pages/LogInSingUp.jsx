@@ -7,7 +7,7 @@ export const LogInSingUp = () => {
       <input type="text" placeholder="Your Name" />
       <input type="email" placeholder="Your Email" />
       <input type="password" placeholder="Your Password" />
-      <button>Continue</button>
+      <button className="login-btn">Continue</button>
       <div className="signuplogin">
         <p>Already having an Account? <span>Login here</span></p>
       </div>
