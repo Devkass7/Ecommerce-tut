@@ -1,5 +1,7 @@
-
+import {Link} from "react-router"
 import "./Item.css"
+
+
 export default function Item(props) {
   return (
     <div className="item" key={props.key}>
