@@ -1,8 +1,12 @@
 .item{
     width: 250px;
+    display: flex;
+   
+    flex-direction: column; 
 
-   img{ 
+   .item-imag{ 
     border-radius: 5px;
+    width: 100%;
    }
 
     p{

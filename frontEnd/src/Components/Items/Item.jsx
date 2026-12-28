@@ -6,7 +6,7 @@ export default function Item(props) {
   return (
     <div className="item" key={props.key}>
         <Link to={`/product/${props.id}`}>
-            <img src={props.image} alt={ `Photo of ${props.name}` } />
+            <img className="item-image" src={props.image} alt={ `Photo of ${props.name}` } />
         </Link>
         <p>{props.name}</p>
         <div className="item-prices">
