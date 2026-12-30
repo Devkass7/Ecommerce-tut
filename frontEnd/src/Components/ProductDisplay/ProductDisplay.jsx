@@ -1,4 +1,5 @@
 import "./ProductDisplay.css";
+import star_icon from "../Assets/star_icon.png";
 
 export default function ProductDisplay(props) {
   const { product } = props;
@@ -16,6 +17,7 @@ export default function ProductDisplay(props) {
       </div>
       <div className="productDisplay-left">
         <h1 className="productDisplay-title">{product.name}</h1>
+        <div className="productDisplay-right-star">
       </div>
     </div>
   );
