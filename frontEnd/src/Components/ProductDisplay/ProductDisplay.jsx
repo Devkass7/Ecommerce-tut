@@ -1,9 +1,22 @@
-import "./ProductDisplay.css"
+import "./ProductDisplay.css";
 
 export default function ProductDisplay(props) {
+  const { product } = props;
   return (
-   <div className="productDisplay">
-    <h1>{props.product.name}</h1>
-   </div>
-  )
+    <div className="productDisplay">
+      <div className="productDisplay-right">
+        <div className="productdisplay-img-list">
+          <img src={product.image} alt="" />
+          <img src={product.image} alt="" />
+          <img src={product.image} alt="" />
+        </div>
+        <div className="productdisplay-img">
+          <img className="productdisplay-img-main" src={product.image} alt="" />
+        </div>
+      </div>
+      <div className="productDisplay-left">
+        <h1 className="productDisplay-title">{product.name}</h1>
+      </div>
+    </div>
+  );
 }
