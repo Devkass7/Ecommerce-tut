@@ -1,5 +1,6 @@
 import "./ProductDisplay.css";
 import star_icon from "../Assets/star_icon.png";
+import star_dull_icon from "../Assets/star_dull_icon.png";
 
 export default function ProductDisplay(props) {
   const { product } = props;
@@ -22,7 +23,7 @@ export default function ProductDisplay(props) {
           <img src={star_icon} alt="" />
           <img src={star_icon} alt="" />
           <img src={star_icon} alt="" />
-          <img src={star_icon} alt="" />
+          <img src={star_dull_icon} alt="" />
         </div>
         <p className="productDisplay-price">Price: ${product.price}</p>
         <p className="productDisplay-description">{product.description}</p>
