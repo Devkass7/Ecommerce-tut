@@ -18,6 +18,14 @@ export default function ProductDisplay(props) {
       <div className="productDisplay-left">
         <h1 className="productDisplay-title">{product.name}</h1>
         <div className="productDisplay-right-star">
+          <img src={star_icon} alt="" />
+          <img src={star_icon} alt="" />
+          <img src={star_icon} alt="" />
+          <img src={star_icon} alt="" />
+          <img src={star_icon} alt="" />
+        </div>
+        <p className="productDisplay-price">Price: ${product.price}</p>
+        <p className="productDisplay-description">{product.description}</p>
       </div>
     </div>
   );
