@@ -23,7 +23,7 @@ export const ShopCategory = (props) => {
          {all_product.map((el,i) => {
           if(el.category === props.category) {return (
                     <Item
-                        key={i}
+                        keyid={i}
                         id ={el.id}
                       image={el.image}
                       name={el.name}
