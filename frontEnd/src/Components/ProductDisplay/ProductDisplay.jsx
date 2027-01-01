@@ -3,7 +3,7 @@ import star_icon from "../Assets/star_icon.png";
 import star_dull_icon from "../Assets/star_dull_icon.png";
 
 export default function ProductDisplay(props) {
-  const { product } = props;
+  const product  = props.product;
   return (
     <div className="productDisplay">
       <div className="productDisplay-right">
