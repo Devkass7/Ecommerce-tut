@@ -4,7 +4,7 @@ import "./Item.css"
 
 export default function Item(props) {
   return (
-    <div className="item" key={props.key}>
+    <div className="item" key={props.keyid}>
         <Link to={`/product/${props.id}`}>
             <img className="item-image" src={props.image} alt={ `Photo of ${props.name}` } />
         </Link>
